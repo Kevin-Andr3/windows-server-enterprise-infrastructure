@@ -1,0 +1,62 @@
+enable
+configure terminal
+hostname ROUTER-PISOS
+
+! --- CONFIGURACIÓN PISO 1 (SISTEMAS Y VENTAS) ---
+interface GigabitEthernet0/0
+ description Cable_Hacia_Piso1
+ ip address 192.168.10.65 255.255.255.192
+ ip helper-address 192.168.10.66
+ no shutdown
+exit
+
+! --- CONFIGURACIÓN PISO 2 (LOGÍSTICA) ---
+interface GigabitEthernet0/1
+ description Cable_Hacia_Piso2
+ ip address 192.168.10.129 255.255.255.192
+ ip helper-address 192.168.10.66
+ no shutdown
+exit
+
+! --- CONFIGURACIÓN PISO 3 (FINANZAS Y GERENCIA) ---
+interface GigabitEthernet0/2
+ description Cable_Hacia_Piso3
+ ip address 192.168.10.193 255.255.255.192
+ ip helper-address 192.168.10.66
+ no shutdown
+exit
+
+! --- COMANDOS DE DESBLOQUEO DE ENRUTAMIENTO Y RELAY ---
+ip routing
+ip dhcp relay information trust-all
+end
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+enable
+configure terminal
+hostname PISO1-SW
+interface range FastEthernet0/1 - 24
+ switchport mode access
+ no shutdown
+end
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+enable
+configure terminal
+hostname PISO2-SW
+interface range FastEthernet0/1 - 24
+ switchport mode access
+ no shutdown
+end
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+enable
+configure terminal
+hostname PISO3-SW
+interface range FastEthernet0/1 - 24
+ switchport mode access
+ no shutdown
+end
