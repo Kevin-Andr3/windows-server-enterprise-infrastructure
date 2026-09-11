@@ -106,11 +106,11 @@ Este proyecto fue estructurado bajo una visión de ingeniería de negocios. Medi
    - Despliegue de Infraestructura Microsoft: Instalación y configuración de Windows Server 2022 como Controlador de Dominio principal (syncro.pe).
    - Gestión de Identidades y Accesos (IAM): Diseño de la estructura de Active Directory (AD DS) mediante Unidades Organizativas (OUs) y automatización de nomenclatura corporativa.
    - Seguridad y Hardening: Creación e implementación de Directivas de Grupo (GPOs) avanzadas para la restricción de consolas (CMD), bloqueo del Panel de Control en terminales vulnerables y despliegue automatizado de entornos de trabajo seguros.
-   - Servicios Esenciales de Red: Integración nativa de servicios DNS (zonas directas/inversas) y DHCP (configuración de ámbitos y exclusiones por VLAN).
    - Servicios Web y Almacenamiento: Hosting de la intranet corporativa mediante IIS e implementación de un servidor FTP seguro con aislamiento estricto de usuarios.
 - Alvaro Luis Suica Salcedo
   Rol: Diseño de Planta, Layout, Direccionamiento IP & Valoración Económica
    - Diseño de Infraestructura Física: Modelado del layout de oficinas en 2D/3D y optimización de espacios para el cuarto de servidores (MDF) y cableado estructurado.
    - Planeamiento de Red: Diseño del esquema de direccionamiento IP e enrutamiento general para los departamentos de la empresa.
+   - Servicios Esenciales de Red: Integración nativa de servicios DNS (zonas directas/inversas) y DHCP (configuración de ámbitos y exclusiones por VLAN).
    - Conectividad e Integración Lógica: Configuración en Cisco Packet Tracer de subinterfaces para Inter-VLAN routing y el agente de retransmisión DHCP Relay para enlazar la red Cisco con el servidor Windows.
    - Análisis Financiero: Desarrollo del presupuesto integral del proyecto y cálculo del Retorno de Inversión (ROI) y viabilidad económica del negocio.
